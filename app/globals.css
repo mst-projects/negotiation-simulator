@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #f4f3ee;
+  --color-deep: #eeeee8;
+  --color-panel: #ffffff;
+  --color-panel-strong: #f8f8f4;
+  --color-line: #d8d8d0;
+  --color-copy: #1b1d1a;
+  --color-muted: #666a63;
+  --color-cyan: #214d40;
+  --color-violet: #53616b;
+  --color-caution: #8b5d25;
+  --color-danger: #a33d3d;
+  --font-sans: "Inter", "Avenir Next", "Segoe UI", sans-serif;
+  --font-display: "Iowan Old Style", "Baskerville", "Palatino Linotype", serif;
+  --font-mono: "SFMono-Regular", "Cascadia Code", "Roboto Mono", monospace;
+}
+
+:root {
+  color-scheme: light;
+  background: var(--color-void);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--color-void);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--color-void);
+  color: var(--color-copy);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgb(33 77 64 / 16%);
+  color: var(--color-copy);
+}
+
+button,
+textarea,
+input {
+  font: inherit;
+}
+
+textarea {
+  field-sizing: content;
+}
+
+@keyframes regenerate {
+  0% {
+    background-color: rgb(33 77 64 / 10%);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+.regenerated {
+  animation: regenerate 800ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
