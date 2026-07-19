@@ -155,6 +155,10 @@ opts in; default abuse-monitoring retention remains separate from this app's
 `store: false` setting. See the [OpenAI data controls
 documentation](https://developers.openai.com/api/docs/guides/your-data).
 
+## License
+
+This project is available under the [MIT License](LICENSE).
+
 ## Project record
 
 - [Product brief](docs/PROJECT_BRIEF.md)

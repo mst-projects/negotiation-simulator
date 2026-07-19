@@ -803,3 +803,22 @@ period, but an unrestricted public endpoint would allow third parties to consume
 the product owner's OpenAI API credits. A shared high-entropy review code is the
 smallest control that protects the costly model routes without expanding the MVP
 into an authentication product.
+
+## D-047 — Publish the repository under the MIT License
+
+- Date: 2026-07-19
+- Status: Accepted
+
+### Decision
+
+Publish the hackathon repository publicly under the MIT License. Use
+“Negotiation Simulator contributors” as the copyright holder label and keep all
+runtime secrets, Vercel project metadata, and the shared judge-access code out of
+the repository.
+
+### Reason
+
+The official submission rules allow a public repository when it carries a
+relevant open-source licence. Public access gives judges the lowest-friction way
+to inspect the architecture, dated decision history, tests, and Build Week
+commits while the deployed GPT-5.6 routes remain protected separately.

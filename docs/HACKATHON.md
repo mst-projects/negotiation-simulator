@@ -53,10 +53,11 @@ Source: <https://openai.devpost.com/>
 - [x] GPT-5.6 integration
 - [x] Fictional sample matter
 - [x] Repository setup and test instructions
+- [x] Public repository with MIT licence
 - [x] Codex/GPT-5.6 implementation notes
 - [x] Protected public demo deployment
 - [ ] Public YouTube demo under three minutes
 - [x] Devpost description draft
 - [x] Screenshots and thumbnail
-- [ ] Licence decision
+- [x] MIT licence for the public repository
 - [ ] `/feedback` Codex Session ID

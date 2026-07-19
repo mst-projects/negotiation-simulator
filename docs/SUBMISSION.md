@@ -177,7 +177,8 @@ bundled sample matter.
 
 - Deployed application URL:
   **[https://negotiation-simulator-sable.vercel.app](https://negotiation-simulator-sable.vercel.app)**
-- Repository URL: **[REPOSITORY URL]**
+- Repository URL:
+  **[https://github.com/mst-projects/negotiation-simulator](https://github.com/mst-projects/negotiation-simulator)**
 - Public YouTube video URL: **[YOUTUBE URL]**
 - Codex `/feedback` Session ID: **[SESSION ID]**
 - Private testing instructions: include the current shared review code; never

@@ -220,3 +220,7 @@
   GPT-5.6 run completed all four stages with six messages and a projected
   outcome in approximately 63 seconds. The review code is intentionally absent
   from repository files and must be shared only in private testing instructions.
+- Approved public repository distribution under the MIT License and recorded the
+  choice as D-047. Added the standard MIT text, package metadata, and README
+  notice, then reauthenticated GitHub CLI as `mst-projects`. The target public
+  repository is <https://github.com/mst-projects/negotiation-simulator>.
