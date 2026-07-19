@@ -777,3 +777,29 @@ The implemented futuristic treatment felt visually noisy and did not convey the
 simple, trustworthy legal-tech character requested by the product owner. A
 quieter document-like system puts attention on the dispute, proposed messages,
 and outcome while preserving a contemporary product feel.
+
+## D-046 — Protect the deployed judge demo with one shared access code
+
+- Date: 2026-07-19
+- Status: Accepted
+
+### Decision
+
+Add optional application-level access protection controlled by a server-only
+`DEMO_ACCESS_CODE` environment variable. When configured, show one minimal
+review-code screen and require a valid derived `HttpOnly` cookie for the page and
+all three GPT-5.6 routes. Keep protection disabled when the variable is absent so
+local setup remains unchanged.
+
+Store only a SHA-256-derived token in the cookie, compare submitted codes and
+tokens in constant time, use `Secure` cookies in production, and share the
+actual code only through private Devpost testing instructions. Do not add
+accounts or persistence.
+
+### Reason
+
+The hackathon deployment must remain available to judges through the judging
+period, but an unrestricted public endpoint would allow third parties to consume
+the product owner's OpenAI API credits. A shared high-entropy review code is the
+smallest control that protects the costly model routes without expanding the MVP
+into an authentication product.

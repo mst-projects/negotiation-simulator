@@ -1,6 +1,6 @@
 # Negotiation Simulator — MVP Product and Technical Specification
 
-- Version: 0.4
+- Version: 0.5
 - Date: 2026-07-18
 - Status: **Approved by the product owner on 2026-07-18; implementation is
   authorized**
@@ -263,6 +263,28 @@ After the outcome:
 
 Do not use a blocking disclaimer modal.
 
+### 4.14 Judge access protection
+
+The deployed hackathon demo uses one shared review code to reduce unauthorized
+OpenAI API usage.
+
+- Enable protection only when the server-only `DEMO_ACCESS_CODE` environment
+  variable is configured.
+- Keep local development unchanged when the variable is absent.
+- Show a minimal access screen using the approved visual system before exposing
+  the simulator.
+- Accept the code through a same-origin server route and compare it in constant
+  time.
+- Store only a derived access token in an `HttpOnly`, `SameSite=Lax` cookie;
+  never store the submitted code in browser-accessible JavaScript state or local
+  storage.
+- Protect all three GPT-5.6 simulation routes on the server, not only the page.
+- Return a generic unauthorized response and never reveal whether protection is
+  configured or how the expected token is derived.
+- Do not add accounts, user profiles, password recovery, or persistent sessions.
+- Share the review code only in private Devpost testing instructions, not in the
+  repository, screenshots, video, or public project description.
+
 ## 5. Visual specification
 
 ### 5.1 Character
@@ -279,6 +301,8 @@ and deliberately free of science-fiction or generic AI styling.
 - Responsive down to a 375 px mobile viewport
 - No navigation sidebar, dashboard, case list, or chart
 - Initial and result states share one route and shell
+- The access screen uses the same shell, one short explanation, one password
+  field, and one primary button; it adds no navigation or account UI
 
 ### 5.3 Proposed design tokens
 

@@ -186,3 +186,37 @@
   cyan/violet styling, and decorative AI spark icon without changing the user
   flow or simulation behavior. Recorded the superseding decision as D-045 and
   updated the approved specification to version 0.4.
+- Re-verified the official Devpost submission rules on 2026-07-19. Confirmed the
+  July 21 at 5:00 PM Pacific deadline, public sub-three-minute YouTube demo with
+  English audio covering both Codex and GPT-5.6, repository and README
+  requirements, `/feedback` Session ID, English-material requirement, and free
+  judge access through August 5 at 5:00 PM Pacific.
+- Added a copy-ready English Devpost submission draft and a timed 2:45 demo
+  script. Expanded the README with the required Codex collaboration, human
+  decision, GPT-5.6 architecture, and live model-tuning explanation. The
+  remaining submission dependencies are deployment/repository/video URLs,
+  screenshots, licence or private-sharing choice, and the `/feedback` Session
+  ID.
+- Ran a fresh production-mode GPT-5.6 simulation using only the bundled
+  fictional dispute and lease. Verified the completed six-message path and
+  outcome visually, then captured clean submission assets without development
+  tooling: a sample-filled input screen, 1440 × 900 result view, full-path
+  result, and 1200 × 630 thumbnail. The remaining submission dependencies are
+  deployment/repository/video URLs, licence or private-sharing choice, and the
+  `/feedback` Session ID.
+- Added the approved shared judge-access gate and updated the specification to
+  version 0.5. Protection is enabled only when `DEMO_ACCESS_CODE` is configured;
+  the submitted code is checked through a same-origin server route, only a
+  derived token is stored in an `HttpOnly` cookie, and all three GPT-5.6 routes
+  reject unauthenticated requests before model work. Added unit and component
+  coverage, bringing the suite to 17 passing tests.
+- Created and linked the Vercel project
+  `mstprojects-projects/negotiation-simulator`, registered encrypted production
+  values for `OPENAI_API_KEY` and `DEMO_ACCESS_CODE`, and deployed the protected
+  production alias at <https://negotiation-simulator-sable.vercel.app>.
+- Verified the public deployment end to end: page and lease returned `200`, an
+  unauthenticated direct simulation request returned `401`, the review code
+  opened the app, the one-click sample attached the fictional lease, and a live
+  GPT-5.6 run completed all four stages with six messages and a projected
+  outcome in approximately 63 seconds. The review code is intentionally absent
+  from repository files and must be shared only in private testing instructions.

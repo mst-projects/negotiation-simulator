@@ -1,6 +1,6 @@
 # OpenAI Build Week Submission Record
 
-Last verified: 2026-07-18 (Asia/Singapore)
+Last verified: 2026-07-19 (Asia/Singapore)
 
 Source: <https://openai.devpost.com/>
 
@@ -26,6 +26,11 @@ Source: <https://openai.devpost.com/>
   and how GPT-5.6 and Codex were used.
 - Submit the `/feedback` Codex Session ID for the session containing most of the
   core implementation.
+- Keep the working project available free of charge and without restriction
+  through the judging period, which ends 2026-08-05 at 5:00 PM Pacific Time.
+- Submit all materials in English, or provide English translations.
+- Do not use third-party trademarks, copyrighted music, or other unlicensed
+  material in the demo video.
 
 ## Judging criteria to design for
 
@@ -44,14 +49,14 @@ Source: <https://openai.devpost.com/>
 
 ## Submission checklist
 
-- [ ] Runnable application
-- [ ] GPT-5.6 integration
-- [ ] Fictional sample matter
-- [ ] Repository setup and test instructions
-- [ ] Codex/GPT-5.6 implementation notes
-- [ ] Public demo deployment or frictionless local test path
+- [x] Runnable application
+- [x] GPT-5.6 integration
+- [x] Fictional sample matter
+- [x] Repository setup and test instructions
+- [x] Codex/GPT-5.6 implementation notes
+- [x] Protected public demo deployment
 - [ ] Public YouTube demo under three minutes
-- [ ] Devpost description
-- [ ] Screenshots and thumbnail
+- [x] Devpost description draft
+- [x] Screenshots and thumbnail
 - [ ] Licence decision
 - [ ] `/feedback` Codex Session ID
