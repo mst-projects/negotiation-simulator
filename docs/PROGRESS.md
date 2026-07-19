@@ -222,5 +222,7 @@
   from repository files and must be shared only in private testing instructions.
 - Approved public repository distribution under the MIT License and recorded the
   choice as D-047. Added the standard MIT text, package metadata, and README
-  notice, then reauthenticated GitHub CLI as `mst-projects`. The target public
-  repository is <https://github.com/mst-projects/negotiation-simulator>.
+  notice, then reauthenticated GitHub CLI as `mst-projects`. Created and pushed
+  the public repository at
+  <https://github.com/mst-projects/negotiation-simulator>; GitHub reports it as
+  public and recognises the repository licence as MIT.
